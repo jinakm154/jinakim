@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AMOREPACIFIC | Create New Beauty</title>
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;color:#152f45;font:16px/1.8 Arial,"Malgun Gothic",sans-serif;word-break:keep-all}
+a,button,summary{color:inherit;cursor:pointer;text-decoration:none}
+button{background:none;border:none;font:inherit}
+header,nav,.controls,footer{display:flex;align-items:center;justify-content:space-between;gap:2vw}
+header{position:absolute;top:0;width:100%;padding:22px 5%;z-index:3;border-bottom:1px solid #19395426}
+.logo{font-size:clamp(17px,1.6vw,27px);letter-spacing:.055em}
+nav,header>a:last-child{font-size:14px;font-weight:600}
+nav a:hover,footer a:hover{text-decoration:underline}
+#menu{display:none}
+.hero{min-height:92svh;position:relative;overflow:hidden;display:flex;align-items:center;padding:110px 8%;background:linear-gradient(125deg,#f8fcfd 4%,#d7ebf6 43%,#83b3d0 85%,#dceff9)}
+.art{position:absolute;width:47vw;aspect-ratio:1;right:4%;top:50%;transform:translateY(-48%);filter:drop-shadow(16px 36px 26px #25496533)}
+i{position:absolute;border-radius:50%;background:
+radial-gradient(ellipse 20% 6% at 32% 10%,#fffe,transparent),
+radial-gradient(circle at 76% 84%,white,transparent 4%),
+radial-gradient(circle at 41% 35%,transparent 42%,#f7ffff90 56%,#42779888 66%,#eeffff 69%,#6190ac 71%),
+linear-gradient(149deg,#fff9,#689bbd88 41%,#e7faff 72%,#8cbcdf);
+box-shadow:inset 3px 4px 9px #fff,inset -6px -9px 16px #295a7f80,0 1px 2px #fff}
+i:first-child{inset:11%;border-radius:55% 45% 51% 49% / 49% 50% 50% 51%;transform:rotate(-21deg)}
+i:nth-child(2){width:29%;aspect-ratio:1;right:2%;bottom:5%}
+i:nth-child(3){width:15%;aspect-ratio:1;left:1%;top:12%}
+i:nth-child(4){width:7%;aspect-ratio:1;right:9%;top:15%}
+i:nth-child(5){width:5%;aspect-ratio:1;bottom:18%;left:10%}
+.copy{position:relative}
+h1,h2,strong{font:normal clamp(52px,8.4vw,155px)/.96 Georgia,serif;letter-spacing:-.055em;margin:0}
+h1 em{font-weight:400}
+.hero p{font-size:clamp(16px,1.4vw,23px);margin:28px 0 38px}
+.more{border-bottom:1px solid;padding-bottom:9px;font-size:14px}
+.controls{position:absolute;bottom:5%;left:8%;font-size:14px}
+.controls button{font-size:24px;padding:0 10px}
+.scroll{position:absolute;right:6%;bottom:6%;font-size:12px;letter-spacing:.15em}
+section,footer{padding:8vw}
+small{display:block;letter-spacing:.16em;margin-bottom:24px;font-size:12px}
+h2{font-size:clamp(42px,5vw,90px);line-height:1.08;margin-bottom:25px}
+.split,.stats,.brands{display:grid;grid-template-columns:1fr 1fr;gap:6vw;align-items:center}
+.photo{background:linear-gradient(145deg,#b2d1e4,#f6f3ec);width:100%;aspect-ratio:1.2;object-fit:cover}
+details{border-top:1px solid #8798a6;padding:18px 0}
+summary{font-size:19px}
+p{max-width:620px}
+#brands{background:#f4f1eb}
+.brands{gap:0 6vw;align-items:start;margin-top:50px}
+.brands summary{font:28px Georgia;padding:12px 0}
+.brands a{border-bottom:1px solid}
+#global,footer{background:#17384e;color:white}
+strong{display:block;font-size:clamp(40px,5vw,88px);margin-bottom:20px}
+.stats{margin-top:50px}
+footer{flex-wrap:wrap;font-size:13px;padding:4vw 8%}
+@media(max-width:800px){
+#menu{display:block;font-size:22px}
+nav,header>a:last-child{display:none}
+nav.open{display:grid;position:absolute;top:100%;left:0;width:100%;background:white;padding:24px;gap:16px}
+.split,.brands,.stats{grid-template-columns:1fr;gap:26px}
+.brands{gap:0}
+section,footer{padding:65px 7%}
+.hero{align-items:flex-start;min-height: max(720px,95svh)}
+.art{width:min(85vw,46vh);top:auto;transform:none;bottom:7%;right:-3%}
+h1{font-size:min(12vw,75px)}
+.hero p{margin:18px 0}
+.scroll{display:none}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+<a class="logo" href="#top">AMOREPACIFIC</a>
+<button id="menu" aria-expanded="false" aria-label="메뉴">☰</button>
+<nav><a href="#about">기업소개</a><a href="#brands">브랜드</a><a href="#science">연구개발</a><a href="#global">글로벌 사업</a><a href="#esg">지속가능경영</a></nav>
+<a href="https://www.apgroup.com/int/ko/index.html">공식 홈페이지 ↗</a>
+</header>
+<main>
+<section class="hero" id="top">
+<div class="art" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+<div class="copy" aria-live="polite">
+<h1>Create New<br><em>Beauty</em></h1>
+<p>당신의 아름다움이 온전히 빛나도록</p>
+<a class="more" href="#about">기업 소개 보기　 ↗</a>
+</div>
+<div class="controls"><button aria-label="이전 슬라이드">←</button><span>01　 /　 03</span><button aria-label="다음 슬라이드">→</button></div>
+<a class="scroll" href="#about">SCROLL　↓</a>
+</section>
+<section id="about" class="split">
+<div><small>ABOUT AMOREPACIFIC</small>
+<h2>81 Years of Beauty</h2>
+<p>개성에서 시작한 동백 머릿기름에 담긴 정성은 오늘날 피부를 연구하는 과학으로 이어집니다. 아모레퍼시픽은 스킨케어와 메이크업부터 헤어케어와 이너뷰티까지 일상 속 아름다움을 연구합니다.</p>
+<details><summary>아모레퍼시픽의 발자취</summary>
+<p>1945　태평양화학공업사 창립<br>1954　화장품 연구실 개설<br>2006　주식회사 아모레퍼시픽 분할 설립<br>2025　창립 80주년과 비전 2035 발표</p></details>
+<details><summary>기업 비전과 핵심 가치</summary><p>사람을 아름답게, 세상을 아름답게. 고객을 먼저 생각하고 서로의 차이를 존중하며, 열린 협력과 정직한 행동으로 새로운 아름다움에 도전합니다.</p></details></div>
+<a href="https://www.seoul.go.kr/story/architecture/2021/stroll_03.html"><img class="photo" src="https://www.seoul.go.kr/story/architecture/2021/images/stroll/stroll03_01.jpg" alt="서울 용산 아모레퍼시픽 본사 · 서울시 건축 산책" onerror="this.replaceWith('서울시 건축 산책에서 용산 본사 둘러보기 ↗')"></a>
+</section>
+<section id="brands"><small>OUR BRANDS</small><h2>Discover Our Brands</h2>
+<div class="brands">
+<details><summary>Sulwhasoo</summary><p>설화수는 인삼 연구와 한국의 미감을 담은 럭셔리 스킨케어 브랜드입니다.</p><a href="https://www.sulwhasoo.com/">설화수 방문 ↗</a></details>
+<details><summary>LANEIGE</summary><p>라네즈는 피부의 수분을 연구해 스킨케어와 립 케어 제품을 만듭니다.</p><a href="https://www.laneige.com/">라네즈 방문 ↗</a></details>
+<details><summary>HERA</summary><p>헤라는 서울의 현대적인 감각을 컬러와 피부 표현으로 풀어냅니다.</p><a href="https://www.hera.com/">헤라 방문 ↗</a></details>
+<details><summary>IOPE</summary><p>아이오페는 피부과학 연구를 바탕으로 고효능 스킨케어를 개발합니다.</p><a href="https://www.iope.com/">아이오페 방문 ↗</a></details>
+<details><summary>AESTURA</summary><p>에스트라는 민감한 피부를 위해 피부 장벽을 연구합니다.</p><a href="https://www.aestura.com/">에스트라 방문 ↗</a></details>
+<details><summary>COSRX</summary><p>코스알엑스는 피부 고민에 따라 성분과 효능에 집중한 제품을 선보입니다.</p><a href="https://www.cosrx.com/">코스알엑스 방문 ↗</a></details>
+</div></section>
+<section id="science" class="split"><div><small>RESEARCH & INNOVATION</small><h2>Science Meets Beauty</h2></div>
+<div><h3>동백과 녹차에서 전자피부까지</h3><p>아모레퍼시픽은 자연에서 얻은 원료가 피부에 미치는 영향을 연구합니다. 2026년에는 MIT 연구팀과 함께 개발한 전자피부 플랫폼 ‘스킨사이트’를 공개하며 피부 변화를 측정하는 기술로 연구 영역을 넓혔습니다.</p><a class="more" href="https://www.apgroup.com/int/ko/news/2026-01-05-2.html">스킨사이트 알아보기 ↗</a></div></section>
+<section id="global"><small>GLOBAL BUSINESS</small><h2>Beyond Korea, Toward the World</h2>
+<p>북미에서는 스킨케어 브랜드를 키우고, 유럽과 중동에서는 현지 유통망을 넓혀 더 많은 고객과 만나고 있습니다.</p>
+<div class="stats"><div><strong>4조 2,528억 원</strong>2025년 아모레퍼시픽 연결 매출</div><div><strong>47%</strong>2025년 해외법인 및 수출 매출 비중</div></div></section>
+<section id="esg"><small>SUSTAINABILITY</small><h2>A MORE Beautiful Promise</h2>
+<p>제품을 만들 때 쓰는 전력부터 사용 후 남는 포장재까지, 아모레퍼시픽은 제품의 전 과정에서 환경 부담을 줄이고 있습니다.</p>
+<div class="stats"><div><strong>100%</strong>2025년 재생전력 전환율</div><div><strong>1,945톤</strong>2025년 신규 석유 유래 플라스틱 포장재 감축량</div></div></section>
+</main>
+<footer><div class="logo">AMOREPACIFIC</div><div>서울특별시 용산구 한강대로 100<br>2026 비공식 기업소개 디자인 시안</div><a href="#top">맨 위로 ↑</a></footer>
+<script>
+const menu = document.querySelector('#menu');
+const nav = document.querySelector('nav');
+function toggleMenu(){
+  menu.setAttribute('aria-expanded',nav.classList.toggle('open'));
+}
+menu.onclick = toggleMenu;
+nav.onclick = () => {
+  if(nav.classList.contains('open')) toggleMenu();
+};
+const slides = [
+  ['Create New','Beauty','당신의 아름다움이 온전히 빛나도록','기업 소개','#about',0],
+  ['Beauty in','Science','자연에서 찾은 가능성을 피부과학으로 연구합니다','연구개발','#science',-38],
+  ['Our Beauty','Promise','더 아름다운 내일을 위한 약속','지속가능경영','#esg',180]
+];
+let current = 0;
+document.querySelectorAll('.controls button').forEach((button,index)=>{
+  button.onclick = () => {
+    current = (current + (index ? 1 : -1) + slides.length) % slides.length;
+    const [title,end,caption,label,target,hue] = slides[current];
+    document.querySelector('h1').innerHTML = title+'<br><em>'+end+'</em>';
+    document.querySelector('.copy p').textContent = caption;
+    const link = document.querySelector('.copy a');
+    link.href = target;
+    link.textContent = label+' 보기　 ↗';
+    document.querySelector('.controls span').textContent = '0'+(current+1)+'　 /　 03';
+    document.querySelector('.art').style.filter = 'hue-rotate('+hue+'deg)';
+  };
+});
+</script>
+</body>
+</html>
